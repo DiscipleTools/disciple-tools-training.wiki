@@ -4,6 +4,8 @@ This plugin adds simple training events tracking inside Disciple Tools. It has f
 
 ## Table of Contents
 
+1. [Features](Features)
+
 1. [Generation Tracking](Generation-Tracking)
 
 1. [Location/Saturation Tracking](Location-Tracking)
