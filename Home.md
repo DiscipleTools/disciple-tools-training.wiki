@@ -2,6 +2,14 @@
 
 This plugin adds simple training events tracking inside Disciple Tools. It has features to support sharing, tasks, meeting times, connections to participants and leaders, and mapped locations.
 
+## Table of Contents
+
+1. Generation Tracking
+
+1. Location/Saturation Tracking
+
+1. Tagging
+
 ---
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/screenshot.png)
