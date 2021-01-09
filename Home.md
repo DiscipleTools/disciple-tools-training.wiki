@@ -14,6 +14,6 @@ This plugin adds simple training events tracking inside Disciple Tools. It has f
 
 ---
 
-# Screenshot
+## Screenshot
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/screenshot.png)
