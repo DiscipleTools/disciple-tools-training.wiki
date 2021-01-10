@@ -8,10 +8,16 @@ New Mapbox key upgrade unlocks better user experience on registering locations f
 
 ### Delete
 
+New feature for deleting records you have created, or records you are responsible. 
+
 ### Tasks
+
+Track tasks both generally and for future dates. 
 
 ### Shares
 
+Add other users to help with leadership of the training and administration of it.
+
 ### Bulk Edit
 
-### New List Features
+One of the main upgrades to the list page includes bulk edits to multiple trainings at one time.
