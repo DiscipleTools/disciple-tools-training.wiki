@@ -18,7 +18,7 @@ New feature for deleting records you have created, or records you are responsibl
 
 ![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-delete-button.png)
 
---
+---
 
 ### Tasks
 
