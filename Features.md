@@ -10,6 +10,8 @@ New Mapbox key upgrade unlocks better user experience on registering locations f
 
 New feature for deleting records you have created, or records you are responsible. 
 
+![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-delete-button.png)
+
 ### Tasks
 
 Track tasks both generally and for future dates. 
