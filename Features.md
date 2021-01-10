@@ -4,9 +4,13 @@ You can track the date and time of the planned meetings.
 
 ![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-meeting-times.png)
 
+---
+
 ### Upgraded Mapping
 
 New Mapbox key upgrade unlocks better user experience on registering locations for trainings, and for unlocking better metrics mapping in the metrics section. 
+
+---
 
 ### Delete
 
@@ -14,17 +18,23 @@ New feature for deleting records you have created, or records you are responsibl
 
 ![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-delete-button.png)
 
+--
+
 ### Tasks
 
 Track tasks both generally and for future dates. 
 
 ![tracks image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-tasks.png)
 
+---
+
 ### Shares
 
 Add other users to help with leadership of the training and administration of it.
 
 ![shares image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-share.png)
+
+---
 
 ### Bulk Edit
 
