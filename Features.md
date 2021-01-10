@@ -16,9 +16,13 @@ New feature for deleting records you have created, or records you are responsibl
 
 Track tasks both generally and for future dates. 
 
+![tracks image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-tasks.png)
+
 ### Shares
 
 Add other users to help with leadership of the training and administration of it.
+
+![shares image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-share.png)
 
 ### Bulk Edit
 
