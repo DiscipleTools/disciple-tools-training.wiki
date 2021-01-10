@@ -2,6 +2,8 @@
 
 You can track the date and time of the planned meetings.
 
+![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-meeting-times.png)
+
 ### Upgraded Mapping
 
 New Mapbox key upgrade unlocks better user experience on registering locations for trainings, and for unlocking better metrics mapping in the metrics section. 
@@ -27,3 +29,5 @@ Add other users to help with leadership of the training and administration of it
 ### Bulk Edit
 
 One of the main upgrades to the list page includes bulk edits to multiple trainings at one time.
+
+![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-bulk-edit.png)
