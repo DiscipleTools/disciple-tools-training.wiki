@@ -10,6 +10,8 @@ You can track the date and time of the planned meetings.
 
 New Mapbox key upgrade unlocks better user experience on registering locations for trainings, and for unlocking better metrics mapping in the metrics section. 
 
+![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-map.png)
+
 ---
 
 ### Delete
