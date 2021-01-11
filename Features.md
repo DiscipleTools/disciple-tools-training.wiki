@@ -28,6 +28,16 @@ Track tasks both generally and for future dates.
 
 ![tracks image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-tasks.png)
 
+--- 
+
+### Tagging
+
+Tagging is a power tool for reorganizing your trainings, making custom lists of different trainings, etc. 
+
+![tracks image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-tags2.png)
+
+![tracks image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-tags1.png)
+
 ---
 
 ### Shares
