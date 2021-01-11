@@ -43,3 +43,11 @@ Add other users to help with leadership of the training and administration of it
 One of the main upgrades to the list page includes bulk edits to multiple trainings at one time.
 
 ![delete image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-bulk-edit.png)
+
+---
+
+### Generation Tracking
+
+Along with movement thinking, we have prepared the training plugin to track generations of trainings. 
+
+![image](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-training/master/documentation/training-generation.png)
