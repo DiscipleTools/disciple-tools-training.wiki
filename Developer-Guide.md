@@ -9,8 +9,6 @@ You can create a training from an external system with the same API tools used i
 
 
 
-## Adding a Custom Tile Via the Admin Area
-
 
 ## Adding a Custom Tile Programmatically
 
