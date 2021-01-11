@@ -6,7 +6,10 @@ This plugin adds simple training events tracking inside Disciple Tools. It has f
 
 1. [Features](Features)
 
+1. [Configuration Guide](Configuration-Guide)
+
 1. [Developer Guide](Developer-Guide)
+
 
 ---
 
